@@ -47,9 +47,9 @@ We sincerely thank Zhou et al. for their outstanding contribution to the multimo
 
 If you find this work useful, please cite:
 
-```bibtex id="k2m8qx"
-@article{cao2026synergetic,
-  author    = {Cao, Ziyi and Liu, Rui and Lin, Jiajun},
+```bibtex id="r8k3mp"
+@article{cao2026exploring,
+  author    = {Cao, Ziyi and Liu, Rui and Sun, Rui and Lian, Hongrui and Chen, Yong and Zhang, Dell},
   title     = {Exploring the Synergetic and Divergent Potentials of Multimodal Semantics for Feature Fusion-based Video Recommendation},
   journal   = {ACM Transactions on Information Systems},
   year      = {2026},
